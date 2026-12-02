@@ -10,3 +10,11 @@
 
 ## Planned tools
 Python, pandas, matplotlib, Jupyter, GitHub
+
+
+## Setup
+1. Clone the repo.
+2. Create the environment: `py -m venv .venv`
+3. Activate it (PowerShell): `./.venv/Scripts/Activate.ps1`
+4. Install packages: `pip install -r requirements.txt`
+5. Open `notebooks/waste_analysis.ipynb` and select the `.venv` kernel.
