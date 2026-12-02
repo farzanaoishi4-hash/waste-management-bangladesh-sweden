@@ -1,0 +1,27 @@
+# Data sources and licences
+
+## 1. World Bank: What a Waste 2.0 (country level)
+- **Files:** `data/raw/waste2_country_level_data.csv` and `data/raw/waste2_country_level_codebook.csv` (originally `country_level_data.csv` and `country_level_codebook.csv`)
+- **Publisher:** World Bank, "What a Waste" global database
+- **Catalog page:** https://datacatalog.worldbank.org/search/dataset/0039597/what-a-waste-global-database
+- **Edition:** 2.0 (2018). Values refer to different years per country; the codebook file gives the year and source for each value.
+- **Licence:** Creative Commons Attribution 4.0 (CC BY 4.0) according to the World Bank Data Catalog, with the World Bank's additional terms
+- **Downloaded:** 2026-12-02
+- **Changes made:** None to the raw files. Cleaning is done in the notebook.
+- **Note:** This project is not endorsed by the World Bank.
+
+## 2. Our World in Data: share of municipal solid waste collected
+- **File:** `data/raw/owid_share_waste_collected.csv` and its metadata JSON
+- **Original data:** Anshassi and Townsend (2025), based on What a Waste 2.0 data from 2016, standardised and projected to 2020
+- **Page:** https://ourworldindata.org/grapher/share-waste-collected
+- **Licence:** to be confirmed from the "Sources and processing" section of the chart page
+- **Downloaded:** 2026-12-02
+- **Changes made:** None to the raw file.
+
+## 3. Eurostat: municipal waste by treatment, Sweden
+- To be added on Day 4.
+
+## Data notes (comparability)
+1. **Different reference years.** The codebook shows that Bangladesh's values come mainly from around 2011 to 2012, and Sweden's from around 2014 to 2019. This project compares the latest figures in What a Waste 2.0, not figures for the same year.
+2. **"Unaccounted for" is a data gap.** For Bangladesh, most waste (94.75%) is classed as "unaccounted for" in this source. It means the waste is not recorded as composted, recycled, burned or landfilled. It does not prove a particular disposal method.
+3. **Edition.** All World Bank figures used here are from What a Waste 2.0 (2018), not the newer 3.0.

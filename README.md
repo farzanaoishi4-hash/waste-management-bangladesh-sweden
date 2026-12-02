@@ -18,3 +18,7 @@ Python, pandas, matplotlib, Jupyter, GitHub
 3. Activate it (PowerShell): `./.venv/Scripts/Activate.ps1`
 4. Install packages: `pip install -r requirements.txt`
 5. Open `notebooks/waste_analysis.ipynb` and select the `.venv` kernel.
+
+## Data notes
+- Figures come from the World Bank's What a Waste 2.0 and refer to different years for each country (see `DATA_SOURCES.md`).
+- "Unaccounted for" waste in Bangladesh is a data gap, not a measured disposal method.
