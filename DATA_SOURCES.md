@@ -31,6 +31,13 @@
 
 ## Data notes (comparability)
 1. **Different reference years.** The codebook shows that Bangladesh's values come mainly from around 2011 to 2012, and Sweden's from around 2014 to 2019. This project compares the latest figures in What a Waste 2.0, not figures for the same year.
+
 2. **"Unaccounted for" is a data gap.** For Bangladesh, most waste (94.75%) is classed as "unaccounted for" in this source. It means the waste is not recorded as composted, recycled, burned or landfilled. It does not prove a particular disposal method.
+
 3. **Edition.** All World Bank figures used here are from What a Waste 2.0 (2018), not the newer 3.0.
+
 4. Sweden's Eurostat figures and the World Bank What a Waste 2.0 figures use different definitions and reporting rules. Eurostat also changed its recycling reporting rules from reference year 2020, which can cause a break in the series (flag b). Sweden's trend charts will mention this.
+
+5. Bangladesh's total waste figure is an estimate. The World Bank codebook cites a 2012 study of four municipalities (Chittagong, Rajshahi, Rangpur and Patuakhali) with a rate of 0.29 kg per person per day. It is not a national measurement, and the file's total works out to about 0.26 kg per person per day. Waste that is not collected cannot be weighed, so Bangladesh's total is an estimate, while Sweden's is based on measured collection.
+
+6. The World Bank file contains a population count for each country, but the codebook does not state which year it refers to. Per-person figures for Bangladesh therefore use the rate quoted in the codebook (0.29 kg per person per day, 2012) and are treated as estimates.
