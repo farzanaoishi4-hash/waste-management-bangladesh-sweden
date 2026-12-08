@@ -29,6 +29,24 @@
 - **Reuse:** Eurostat allows reuse with acknowledgement of the source. Changes made to the data must be stated.
 - **Flags:** some years carry flag (b), a break in the time series. It is shown in the `OBS_FLAG` column.
 
+## 4. World Bank: What a Waste 3.0 (Bangladesh, 2021 estimate)
+
+- **Publisher:** World Bank Group
+- **Used for:** one Bangladesh value, municipal waste per person per day, reference year 2021 (report Appendix A, Tables A.1 and A.2)
+- **Licence:** report CC BY 3.0 IGO; online dataset CC BY 4.0
+- **Cite as:** Cook, E., Ionkova, K., Bhada-Tata, P., Yadav, S. and van Woerden, F. (2026). What a Waste 3.0: Global Snapshot of Solid Waste Management toward Circularity until 2050. World Bank. https://hdl.handle.net/10986/44141
+- **Changes made:** value entered by hand from the report table (30,472,833 tonnes per year, population 166,974 thousand, about 0.50 kg per person per day). Not endorsed by the World Bank.
+- **Note:** news coverage quotes 0.52 kg for 2022. That is a projection and is not used.
+- **Third-party content:** the World Bank compiles data from other bodies. The source behind the 0.5 figure should be checked in Table A.2 of the report.
+Eurostat also flags a break in the 2024 total (flag b); the reason is not stated in the downloaded file.
+
+## 5. Sources reviewed but not used
+
+- Bangladesh Bureau of Statistics, slides at UN Statistics Division (EGES10, 2023): no licence or terms stated.
+- Waste Concern, Bangladesh Waste Database 2021: no licence or terms stated.
+- News articles (for example TBS News): used only to find leads, never as data.
+- Rule for this project: a source with no stated licence is not reused in charts or data files.
+
 ## Data notes (comparability)
 1. **Different reference years.** The codebook shows that Bangladesh's values come mainly from around 2011 to 2012, and Sweden's from around 2014 to 2019. This project compares the latest figures in What a Waste 2.0, not figures for the same year.
 

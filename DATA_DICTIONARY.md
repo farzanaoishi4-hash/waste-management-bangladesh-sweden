@@ -47,3 +47,4 @@ Dropped Eurostat columns, because they hold one value only: DATAFLOW, LAST UPDAT
 - category_mapping.csv: how the World Bank and Eurostat treatment categories are matched to common names. Both files carry the common name in the column common_category.
 - result_waste_per_person.csv: waste per person per day and share of waste collected for both countries. Bangladesh's per-person figures are estimates (see DATA_SOURCES.md, notes 5 and 6).
 - result_treatment_shares.csv: share of waste by treatment, Bangladesh (World Bank 2011-2012) and Sweden (Eurostat 2012). Empty means not reported. For Bangladesh, 94.75% is "not documented", not a disposal method.
+- `bangladesh_estimates_world_bank.csv`: two hand-entered World Bank estimates for Bangladesh (columns: reference_year, kg_per_person_per_day, upper_value, source, licence, note). Different studies, not a consistent series.
