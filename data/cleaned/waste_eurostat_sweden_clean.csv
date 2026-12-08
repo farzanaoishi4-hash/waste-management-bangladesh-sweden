@@ -1,0 +1,76 @@
+country,operation,year,kg_per_person,flag,unit,source,flag_meaning,period,common_category
+Sweden,Disposal - incineration (D10) and recovery - energy recovery (R1),2010,226,,kg per person per year,Eurostat env_wasmun,,2010-2019,Incineration
+Sweden,Disposal - incineration (D10) and recovery - energy recovery (R1),2011,237,,kg per person per year,Eurostat env_wasmun,,2010-2019,Incineration
+Sweden,Disposal - incineration (D10) and recovery - energy recovery (R1),2012,239,,kg per person per year,Eurostat env_wasmun,,2010-2019,Incineration
+Sweden,Disposal - incineration (D10) and recovery - energy recovery (R1),2013,233,,kg per person per year,Eurostat env_wasmun,,2010-2019,Incineration
+Sweden,Disposal - incineration (D10) and recovery - energy recovery (R1),2014,222,,kg per person per year,Eurostat env_wasmun,,2010-2019,Incineration
+Sweden,Disposal - incineration (D10) and recovery - energy recovery (R1),2015,233,,kg per person per year,Eurostat env_wasmun,,2010-2019,Incineration
+Sweden,Disposal - incineration (D10) and recovery - energy recovery (R1),2016,228,,kg per person per year,Eurostat env_wasmun,,2010-2019,Incineration
+Sweden,Disposal - incineration (D10) and recovery - energy recovery (R1),2017,239,,kg per person per year,Eurostat env_wasmun,,2010-2019,Incineration
+Sweden,Disposal - incineration (D10) and recovery - energy recovery (R1),2018,232,,kg per person per year,Eurostat env_wasmun,,2010-2019,Incineration
+Sweden,Disposal - incineration (D10) and recovery - energy recovery (R1),2019,236,,kg per person per year,Eurostat env_wasmun,,2010-2019,Incineration
+Sweden,Disposal - incineration (D10) and recovery - energy recovery (R1),2020,259,be,kg per person per year,Eurostat env_wasmun,break in time series; estimated,2020-2024,Incineration
+Sweden,Disposal - incineration (D10) and recovery - energy recovery (R1),2021,249,e,kg per person per year,Eurostat env_wasmun,estimated,2020-2024,Incineration
+Sweden,Disposal - incineration (D10) and recovery - energy recovery (R1),2022,233,e,kg per person per year,Eurostat env_wasmun,estimated,2020-2024,Incineration
+Sweden,Disposal - incineration (D10) and recovery - energy recovery (R1),2023,230,e,kg per person per year,Eurostat env_wasmun,estimated,2020-2024,Incineration
+Sweden,Disposal - incineration (D10) and recovery - energy recovery (R1),2024,225,e,kg per person per year,Eurostat env_wasmun,estimated,2020-2024,Incineration
+Sweden,"Disposal - landfill and other (D1-D7, D12)",2010,4,,kg per person per year,Eurostat env_wasmun,,2010-2019,Landfill and other disposal
+Sweden,"Disposal - landfill and other (D1-D7, D12)",2011,3,,kg per person per year,Eurostat env_wasmun,,2010-2019,Landfill and other disposal
+Sweden,"Disposal - landfill and other (D1-D7, D12)",2012,3,,kg per person per year,Eurostat env_wasmun,,2010-2019,Landfill and other disposal
+Sweden,"Disposal - landfill and other (D1-D7, D12)",2013,3,,kg per person per year,Eurostat env_wasmun,,2010-2019,Landfill and other disposal
+Sweden,"Disposal - landfill and other (D1-D7, D12)",2014,3,,kg per person per year,Eurostat env_wasmun,,2010-2019,Landfill and other disposal
+Sweden,"Disposal - landfill and other (D1-D7, D12)",2015,4,,kg per person per year,Eurostat env_wasmun,,2010-2019,Landfill and other disposal
+Sweden,"Disposal - landfill and other (D1-D7, D12)",2016,3,,kg per person per year,Eurostat env_wasmun,,2010-2019,Landfill and other disposal
+Sweden,"Disposal - landfill and other (D1-D7, D12)",2017,2,,kg per person per year,Eurostat env_wasmun,,2010-2019,Landfill and other disposal
+Sweden,"Disposal - landfill and other (D1-D7, D12)",2018,3,,kg per person per year,Eurostat env_wasmun,,2010-2019,Landfill and other disposal
+Sweden,"Disposal - landfill and other (D1-D7, D12)",2019,3,,kg per person per year,Eurostat env_wasmun,,2010-2019,Landfill and other disposal
+Sweden,"Disposal - landfill and other (D1-D7, D12)",2020,2,be,kg per person per year,Eurostat env_wasmun,break in time series; estimated,2020-2024,Landfill and other disposal
+Sweden,"Disposal - landfill and other (D1-D7, D12)",2021,2,e,kg per person per year,Eurostat env_wasmun,estimated,2020-2024,Landfill and other disposal
+Sweden,"Disposal - landfill and other (D1-D7, D12)",2022,2,e,kg per person per year,Eurostat env_wasmun,estimated,2020-2024,Landfill and other disposal
+Sweden,"Disposal - landfill and other (D1-D7, D12)",2023,4,e,kg per person per year,Eurostat env_wasmun,estimated,2020-2024,Landfill and other disposal
+Sweden,"Disposal - landfill and other (D1-D7, D12)",2024,3,be,kg per person per year,Eurostat env_wasmun,break in time series; estimated,2020-2024,Landfill and other disposal
+Sweden,Waste generated,2010,441,,kg per person per year,Eurostat env_wasmun,,2010-2019,Total generated
+Sweden,Waste generated,2011,453,,kg per person per year,Eurostat env_wasmun,,2010-2019,Total generated
+Sweden,Waste generated,2012,454,,kg per person per year,Eurostat env_wasmun,,2010-2019,Total generated
+Sweden,Waste generated,2013,455,,kg per person per year,Eurostat env_wasmun,,2010-2019,Total generated
+Sweden,Waste generated,2014,443,,kg per person per year,Eurostat env_wasmun,,2010-2019,Total generated
+Sweden,Waste generated,2015,451,,kg per person per year,Eurostat env_wasmun,,2010-2019,Total generated
+Sweden,Waste generated,2016,447,,kg per person per year,Eurostat env_wasmun,,2010-2019,Total generated
+Sweden,Waste generated,2017,452,,kg per person per year,Eurostat env_wasmun,,2010-2019,Total generated
+Sweden,Waste generated,2018,434,,kg per person per year,Eurostat env_wasmun,,2010-2019,Total generated
+Sweden,Waste generated,2019,449,,kg per person per year,Eurostat env_wasmun,,2010-2019,Total generated
+Sweden,Waste generated,2020,431,b,kg per person per year,Eurostat env_wasmun,break in time series,2020-2024,Total generated
+Sweden,Waste generated,2021,418,,kg per person per year,Eurostat env_wasmun,,2020-2024,Total generated
+Sweden,Waste generated,2022,395,,kg per person per year,Eurostat env_wasmun,,2020-2024,Total generated
+Sweden,Waste generated,2023,392,,kg per person per year,Eurostat env_wasmun,,2020-2024,Total generated
+Sweden,Waste generated,2024,427,b,kg per person per year,Eurostat env_wasmun,break in time series,2020-2024,Total generated
+Sweden,Recycling - composting and digestion,2010,60,,kg per person per year,Eurostat env_wasmun,,2010-2019,Composting and digestion
+Sweden,Recycling - composting and digestion,2011,64,,kg per person per year,Eurostat env_wasmun,,2010-2019,Composting and digestion
+Sweden,Recycling - composting and digestion,2012,65,,kg per person per year,Eurostat env_wasmun,,2010-2019,Composting and digestion
+Sweden,Recycling - composting and digestion,2013,69,,kg per person per year,Eurostat env_wasmun,,2010-2019,Composting and digestion
+Sweden,Recycling - composting and digestion,2014,72,,kg per person per year,Eurostat env_wasmun,,2010-2019,Composting and digestion
+Sweden,Recycling - composting and digestion,2015,70,,kg per person per year,Eurostat env_wasmun,,2010-2019,Composting and digestion
+Sweden,Recycling - composting and digestion,2016,72,,kg per person per year,Eurostat env_wasmun,,2010-2019,Composting and digestion
+Sweden,Recycling - composting and digestion,2017,70,,kg per person per year,Eurostat env_wasmun,,2010-2019,Composting and digestion
+Sweden,Recycling - composting and digestion,2018,69,,kg per person per year,Eurostat env_wasmun,,2010-2019,Composting and digestion
+Sweden,Recycling - composting and digestion,2019,64,,kg per person per year,Eurostat env_wasmun,,2010-2019,Composting and digestion
+Sweden,Recycling - composting and digestion,2020,78,b,kg per person per year,Eurostat env_wasmun,break in time series,2020-2024,Composting and digestion
+Sweden,Recycling - composting and digestion,2021,82,,kg per person per year,Eurostat env_wasmun,,2020-2024,Composting and digestion
+Sweden,Recycling - composting and digestion,2022,75,,kg per person per year,Eurostat env_wasmun,,2020-2024,Composting and digestion
+Sweden,Recycling - composting and digestion,2023,75,,kg per person per year,Eurostat env_wasmun,,2020-2024,Composting and digestion
+Sweden,Recycling - composting and digestion,2024,82,b,kg per person per year,Eurostat env_wasmun,break in time series,2020-2024,Composting and digestion
+Sweden,Recycling - material,2010,151,,kg per person per year,Eurostat env_wasmun,,2010-2019,Recycling
+Sweden,Recycling - material,2011,149,,kg per person per year,Eurostat env_wasmun,,2010-2019,Recycling
+Sweden,Recycling - material,2012,148,,kg per person per year,Eurostat env_wasmun,,2010-2019,Recycling
+Sweden,Recycling - material,2013,150,,kg per person per year,Eurostat env_wasmun,,2010-2019,Recycling
+Sweden,Recycling - material,2014,146,,kg per person per year,Eurostat env_wasmun,,2010-2019,Recycling
+Sweden,Recycling - material,2015,145,,kg per person per year,Eurostat env_wasmun,,2010-2019,Recycling
+Sweden,Recycling - material,2016,145,,kg per person per year,Eurostat env_wasmun,,2010-2019,Recycling
+Sweden,Recycling - material,2017,142,,kg per person per year,Eurostat env_wasmun,,2010-2019,Recycling
+Sweden,Recycling - material,2018,130,,kg per person per year,Eurostat env_wasmun,,2010-2019,Recycling
+Sweden,Recycling - material,2019,146,,kg per person per year,Eurostat env_wasmun,,2010-2019,Recycling
+Sweden,Recycling - material,2020,87,b,kg per person per year,Eurostat env_wasmun,break in time series,2020-2024,Recycling
+Sweden,Recycling - material,2021,83,,kg per person per year,Eurostat env_wasmun,,2020-2024,Recycling
+Sweden,Recycling - material,2022,82,,kg per person per year,Eurostat env_wasmun,,2020-2024,Recycling
+Sweden,Recycling - material,2023,79,,kg per person per year,Eurostat env_wasmun,,2020-2024,Recycling
+Sweden,Recycling - material,2024,113,b,kg per person per year,Eurostat env_wasmun,break in time series,2020-2024,Recycling

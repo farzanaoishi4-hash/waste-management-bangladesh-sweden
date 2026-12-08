@@ -1,0 +1,11 @@
+source,original_label,common_category,note
+World Bank,recycling,Recycling,
+World Bank,compost,Composting and digestion,
+World Bank,incineration,Incineration,World Bank does not say whether energy recovery is included
+World Bank,landfill_unspecified,Landfill and other disposal,Landfill type is not specified
+World Bank,unaccounted_for,Not documented,"A data gap, not a disposal method"
+Eurostat,Recycling - material,Recycling,
+Eurostat,Recycling - composting and digestion,Composting and digestion,
+Eurostat,Disposal - incineration (D10) and recovery - energy recovery (R1),Incineration,Includes energy recovery
+Eurostat,"Disposal - landfill and other (D1-D7, D12)",Landfill and other disposal,Includes other disposal
+Eurostat,Waste generated,Total generated,"Total, not a treatment"

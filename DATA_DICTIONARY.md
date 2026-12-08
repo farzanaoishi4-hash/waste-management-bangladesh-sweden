@@ -38,3 +38,10 @@ Dropped Eurostat columns, because they hold one value only: DATAFLOW, LAST UPDAT
 | Code | 3-letter country code | text | |
 | Year | Year of the value | year | 2020 is a projection from 2016 data, not a measurement year |
 | Share of total municipal solid waste collected | Share of waste that is collected | % | Based on the same What a Waste data as the World Bank file |
+
+
+## Cleaned files (data/cleaned)
+
+- waste_worldbank_clean.csv: World Bank values for Bangladesh and Sweden, one row per measurement (30 rows), with reference year and source. Empty value means not reported.
+- waste_eurostat_sweden_clean.csv: Eurostat values for Sweden 2010 to 2024, one row per operation and year (75 rows), with quality flags and a period column (2010-2019 and 2020-2024, because of the break in the series).
+- category_mapping.csv: how the World Bank and Eurostat treatment categories are matched to common names. Both files carry the common name in the column common_category.

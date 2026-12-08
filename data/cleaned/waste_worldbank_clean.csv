@@ -1,0 +1,31 @@
+country,group,category,value,unit,reference_year,source,common_category
+Bangladesh,total_waste,generated_tons_year,14778497.33,tonnes per year,2012,World Bank What a Waste 2.0,
+Sweden,total_waste,generated_tons_year,4618168.5,tonnes per year,2019,World Bank What a Waste 2.0,
+Bangladesh,collection,total_percent_of_waste,52.0,%,2012,World Bank What a Waste 2.0,
+Sweden,collection,total_percent_of_waste,100.0,%,2015,World Bank What a Waste 2.0,
+Bangladesh,composition,food_organic_waste,80.58,%,2012,World Bank What a Waste 2.0,
+Sweden,composition,food_organic_waste,23.34,%,2014,World Bank What a Waste 2.0,
+Bangladesh,composition,glass,0.44,%,2012,World Bank What a Waste 2.0,
+Sweden,composition,glass,9.15,%,2014,World Bank What a Waste 2.0,
+Bangladesh,composition,metal,0.5,%,2012,World Bank What a Waste 2.0,
+Sweden,composition,metal,9.2,%,2014,World Bank What a Waste 2.0,
+Bangladesh,composition,other,8.59,%,2012,World Bank What a Waste 2.0,
+Sweden,composition,other,,%,,World Bank What a Waste 2.0,
+Bangladesh,composition,paper_cardboard,3.04,%,2012,World Bank What a Waste 2.0,
+Sweden,composition,paper_cardboard,36.4,%,2014,World Bank What a Waste 2.0,
+Bangladesh,composition,plastic,4.67,%,2012,World Bank What a Waste 2.0,
+Sweden,composition,plastic,6.58,%,2014,World Bank What a Waste 2.0,
+Bangladesh,composition,rubber_leather,1.08,%,2012,World Bank What a Waste 2.0,
+Sweden,composition,rubber_leather,,%,,World Bank What a Waste 2.0,
+Bangladesh,composition,yard_garden_green_waste,1.1,%,2012,World Bank What a Waste 2.0,
+Sweden,composition,yard_garden_green_waste,15.33,%,2014,World Bank What a Waste 2.0,
+Bangladesh,treatment,compost,5.25,%,2011,World Bank What a Waste 2.0,Composting and digestion
+Sweden,treatment,compost,15.63,%,2015,World Bank What a Waste 2.0,Composting and digestion
+Bangladesh,treatment,incineration,,%,,World Bank What a Waste 2.0,Incineration
+Sweden,treatment,incineration,51.2,%,2015,World Bank What a Waste 2.0,Incineration
+Bangladesh,treatment,landfill_unspecified,,%,,World Bank What a Waste 2.0,Landfill and other disposal
+Sweden,treatment,landfill_unspecified,0.8,%,2015,World Bank What a Waste 2.0,Landfill and other disposal
+Bangladesh,treatment,recycling,,%,,World Bank What a Waste 2.0,Recycling
+Sweden,treatment,recycling,32.37,%,2015,World Bank What a Waste 2.0,Recycling
+Bangladesh,treatment,unaccounted_for,94.75,%,,World Bank What a Waste 2.0,Not documented
+Sweden,treatment,unaccounted_for,,%,,World Bank What a Waste 2.0,Not documented
