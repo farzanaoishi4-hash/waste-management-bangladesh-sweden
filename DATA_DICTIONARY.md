@@ -27,8 +27,7 @@ Columns kept for the analysis. The raw files in data/raw are not changed. Cleani
 | geo | Country | text | Sweden |
 | TIME_PERIOD | Year | year | 2010 to 2024 |
 | OBS_VALUE | Municipal waste | kg per person per year | |
-| OBS_FLAG | Quality flag | code | b = break in time series, e = estimated, empty = none |
-
+|b = break in time series, e = estimated, be = both, empty = none|
 Dropped Eurostat columns, because they hold one value only: DATAFLOW, LAST UPDATE, freq (Annual), unit (Kilograms per capita), CONF_STATUS (empty).
 
 ## OWID share of waste collected (owid_share_waste_collected.csv)
