@@ -40,4 +40,5 @@
 
 5. Bangladesh's total waste figure is an estimate. The World Bank codebook cites a 2012 study of four municipalities (Chittagong, Rajshahi, Rangpur and Patuakhali) with a rate of 0.29 kg per person per day. It is not a national measurement, and the file's total works out to about 0.26 kg per person per day. Waste that is not collected cannot be weighed, so Bangladesh's total is an estimate, while Sweden's is based on measured collection.
 
-6. The World Bank file contains a population count for each country, but the codebook does not state which year it refers to. Per-person figures for Bangladesh therefore use the rate quoted in the codebook (0.29 kg per person per day, 2012) and are treated as estimates.
+6. The World Bank file contains a population count for each country, but the codebook does not state which year it refers to. It is not used in the analysis.
+7. For Bangladesh's waste per person, the 2012 population (155,070,101) comes from World Bank World Development Indicators (SP.POP.TOTL), checked on 2026-12-08. Other World Bank releases give slightly different values for 2012 (for example 154,695,368 in a 2014 release).

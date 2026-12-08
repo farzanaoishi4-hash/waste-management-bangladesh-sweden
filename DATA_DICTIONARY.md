@@ -45,3 +45,5 @@ Dropped Eurostat columns, because they hold one value only: DATAFLOW, LAST UPDAT
 - waste_worldbank_clean.csv: World Bank values for Bangladesh and Sweden, one row per measurement (30 rows), with reference year and source. Empty value means not reported.
 - waste_eurostat_sweden_clean.csv: Eurostat values for Sweden 2010 to 2024, one row per operation and year (75 rows), with quality flags and a period column (2010-2019 and 2020-2024, because of the break in the series).
 - category_mapping.csv: how the World Bank and Eurostat treatment categories are matched to common names. Both files carry the common name in the column common_category.
+- result_waste_per_person.csv: waste per person per day and share of waste collected for both countries. Bangladesh's per-person figures are estimates (see DATA_SOURCES.md, notes 5 and 6).
+- result_treatment_shares.csv: share of waste by treatment, Bangladesh (World Bank 2011-2012) and Sweden (Eurostat 2012). Empty means not reported. For Bangladesh, 94.75% is "not documented", not a disposal method.
