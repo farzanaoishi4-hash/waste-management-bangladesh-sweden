@@ -1,4 +1,4 @@
 measure,Bangladesh,Sweden,reference_years
-"Waste per person per day (kg), Bangladesh = total divided by population",0.26,1.24,"Bangladesh 2012 (population year not documented), Sweden 2012"
+"Waste per person per day (kg), Bangladesh = total divided by 2012 population (World Bank WDI)",0.26,1.24,"Bangladesh 2012, Sweden 2012"
 "Waste per person per day (kg), Bangladesh = codebook rate",0.29,1.24,"Bangladesh 2012, Sweden 2012"
 Share of waste collected (%),52.0,100.0,"Bangladesh 2012, Sweden 2015"
