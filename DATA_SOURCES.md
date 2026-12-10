@@ -54,7 +54,7 @@ Eurostat also flags a break in the 2024 total (flag b); the reason is not stated
 
 3. **Edition.** All World Bank figures used here are from What a Waste 2.0 (2018), not the newer 3.0.
 
-4. Sweden's Eurostat figures and the World Bank What a Waste 2.0 figures use different definitions and reporting rules. Eurostat also changed its recycling reporting rules from reference year 2020, which can cause a break in the series (flag b). Sweden's trend charts will mention this.
+4. Sweden's Eurostat figures and the World Bank What a Waste 2.0 figures use different definitions and reporting rules. Eurostat also changed its recycling reporting rules from reference year 2020, which can cause a break in the series (flag b). Eurostat also flags a break in the 2024 total (flag b); the reason is not stated in the downloaded file. Sweden's trend charts will mention both breaks.
 
 5. **Bangladesh's total is an estimate.** The World Bank codebook cites a 2012 study by the Bangladesh Municipal Development Fund (BMDF) of four local authorities (Chittagong City Corporation, Rajshahi City Corporation, Rangpur Municipality and Patuakhali Municipality), with a rate of 0.29 kg per person per day. It is not a national measurement. The file's total works out to about 0.26 kg per person per day. Waste that is never collected is also missing from any weighing, so the true total may differ. Sweden's figures are reported through a national system where nearly all waste is collected.
 
