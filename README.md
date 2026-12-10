@@ -20,7 +20,7 @@ Python, pandas, matplotlib, Jupyter, GitHub
 5. Open `notebooks/waste_analysis.ipynb` and select the `.venv` kernel.
 
 ## Data notes
-- Figures come from the World Bank's What a Waste 2.0 and refer to different years for each country (see `DATA_SOURCES.md`).
+- The main comparison uses the World Bank's What a Waste 2.0 and Eurostat, with reference years that differ between sources. One extra Bangladesh value (2021) comes from What a Waste 3.0 and is shown separately (see `DATA_SOURCES.md`).
 - "Unaccounted for" waste in Bangladesh is a data gap, not a measured disposal method.
 
 ## Charts
