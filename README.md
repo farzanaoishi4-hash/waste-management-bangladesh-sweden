@@ -40,9 +40,13 @@ Python, pandas, matplotlib, Jupyter, GitHub
 
 ### Chart 1: Where municipal waste goes
 
+![Horizontal stacked bars comparing waste treatment in Bangladesh and Sweden](charts/chart1_waste_treatment.png)
+
 Sweden's waste is documented across treatment types: about 52.5% incineration, 32.5% recycling, 14.3% composting and digestion, and 0.7% landfill (Eurostat, 2012). For Bangladesh, 94.75% is unaccounted for in the World Bank data. The codebook notes open dumping as the most common disposal method but reports no share, so this is a data gap and not a measured disposal route. The reference years differ between the two sources.
 
 ### Chart 2: Waste per person per day
+
+![Bar chart of municipal waste per person per day, Bangladesh and Sweden, 2012](charts/chart2_waste_per_person.png)
 
 In 2012, a person in Sweden generated about 1.24 kg of municipal waste per day, against an estimated 0.26 to 0.29 kg in Bangladesh, roughly four to five times more. Sweden's figure is reported through a national system where nearly all waste is collected. Bangladesh's is an estimate from a study of four local authorities, and waste that is never collected is missing from any weighing.
 
