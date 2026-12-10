@@ -10,13 +10,11 @@
 - **Changes made:** None to the raw files. Cleaning is done in the notebook.
 - **Note:** This project is not endorsed by the World Bank.
 
-## 2. Our World in Data: share of municipal solid waste collected
-- **File:** `data/raw/owid_share_waste_collected.csv` and its metadata JSON
-- **Original data:** Anshassi and Townsend (2025), based on What a Waste 2.0 data from 2016, standardised and projected to 2020
+## 2. Our World in Data: share of municipal solid waste collected (not used)
+- **Status:** Reviewed, then removed from the project. The raw files are no longer in the repository.
 - **Page:** https://ourworldindata.org/grapher/share-waste-collected
-- **Licence:** to be confirmed from the "Sources and processing" section of the chart page
-- **Downloaded:** 2026-12-02
-- **Changes made:** None to the raw file.
+- **Reason:** OWID says that data from third-party providers keeps the providers' own licence terms. This indicator combines World Bank data with figures from another study, and the licence for the combined dataset could not be confirmed. The project rule is that a source without a confirmed licence is not reused.
+- **Use in the analysis:** It was only inspected in the notebook, and no chart or result file depends on it. Collection shares come from the World Bank What a Waste 2.0 data.
 
 ## 3. Eurostat: Municipal waste by waste management operations (Sweden)
 
