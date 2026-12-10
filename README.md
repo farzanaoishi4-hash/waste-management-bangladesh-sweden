@@ -34,6 +34,7 @@ Python, pandas, matplotlib, Jupyter, GitHub
 
 - The main comparison uses the World Bank's What a Waste 2.0 and Eurostat, with reference years that differ between sources. One extra Bangladesh value (2021) comes from What a Waste 3.0 and is shown separately (see `DATA_SOURCES.md`).
 - "Unaccounted for" in the World Bank data is the part of the total that is not placed in any treatment category. The codebook notes open dumping as the most common disposal method in Bangladesh but reports no share, so it is a data gap and not a measured disposal route.
+- The MIT licence in this repository covers the code and notebook only. Each data source keeps its own licence, listed in `DATA_SOURCES.md`.
 
 ## Charts
 
